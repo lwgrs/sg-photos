@@ -5,3 +5,6 @@ node_modules
 # build artefacts
 
 public
+
+# shortcode cheat sheet
+shortcode-cheatsheet.md
