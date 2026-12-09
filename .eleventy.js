@@ -44,8 +44,8 @@ eleventyConfig.addCollection("blog", function(collection) {
 	const coll = collection.getFilteredByTag("blog")
  // enable post scheduling - compare UTC dates only (no time component)
   .filter(post => {
-    const now = new Date();
-    const todayUTC = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+    const today = DateTime.now().setZone("America/Toronto");
+    const todayUTC = Date.UTC(today.year, today.month - 1, today.day);
     return post.date.getTime() <= todayUTC;
   });
 	  for(let i = 0; i < coll.length ; i++) {
