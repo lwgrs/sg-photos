@@ -406,3 +406,8 @@ h2 {
   height: 1.13em !important;
   max-height: 1.13em !important;
 }
+
+figure img {
+  max-width: 100%;
+  height: auto;
+}

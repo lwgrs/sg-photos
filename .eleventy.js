@@ -25,6 +25,14 @@ eleventyConfig.addFilter("justYear", (dateString) => {
   return DateTime.fromJSDate(dateObj, { zone: 'utc' }).toFormat('yyyy');
 });
 
+eleventyConfig.addPairedShortcode("photo", function (caption, flickrUrl, imgUrl, width, height, title, alt) {
+  const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+  return `<figure>
+<a href="${flickrUrl}" title="${esc(title)}"><img src="${imgUrl}" width="${width}" height="${height}" alt="${esc(alt || title)}" loading="lazy"/></a>
+<figcaption>${caption.trim()}</figcaption>
+</figure>`;
+});
+
 eleventyConfig.addPlugin(pluginRss, {
   posthtmlRenderOptions: {
     closingSingleTag: "default" // opt-out of <img/>-style XHTML single tags 
