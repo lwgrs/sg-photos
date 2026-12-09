@@ -3,7 +3,7 @@ name: Scheduled Build
 on:
   schedule:
     # Runs daily at 9 AM UTC (adjust timezone as needed)
-    - cron: '0 9 * * *'
+    - cron: '17 9 * * *'
   workflow_dispatch: # Allows manual trigger
 
 jobs:
