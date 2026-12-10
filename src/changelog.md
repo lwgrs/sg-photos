@@ -9,8 +9,7 @@ meta_image: https://photos.srgower.com/img/sgp-logo.jpg
 <p><strong>Roadmap</strong>
     <p style="font-size: smallest; font-style: italic;">📌Things I would like to change or add to the blog</p>
     <div class="notice">
-    <ul>
-      <li>Add markdown support</li>  
+    <ul>  
       <li>Add comments ?</li>
     </ul>
     </div>
